@@ -7,16 +7,16 @@
 
 ### 🚀 Java Full Stack Developer | AI Enthusiast | IT Engineering Graduate
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;React+Developer;AI+Developer;Open+To+Work;Always+Learning+New+Technologies"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;React+Developer;AI+Developer;Open+To+Work;Always+Learning+New+Technologies"/>
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.E. Computer Engineering Graduate
-- 💼 Looking for **Full Stack Java Developer** opportunities
-- 🤖 Building **AI-Based Student Examination Surveillance System**
+- 🎓 B.E. IT Engineering Graduate
+- 💼 Looking for **Java Full Stack Developer** opportunities
+- 🤖 Building **AI-Driven Virtual Repository of Medicinal Herbs in AYUSH**
 - 🌱 Learning **Backend Development, Spring Boot, System Design & DevOps**
 - 🚀 Passionate about solving real-world problems
 - 📍 Pune, Maharashtra, India
