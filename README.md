@@ -7,8 +7,7 @@
 
 ### 🚀 Java Full Stack Developer | AI Enthusiast | IT Engineering Graduate
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;React+Developer;AI+Project+Developer;Open+to+Work"/>
-
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;React+Developer;AI+Developer;Open+To+Work;Always+Learning+New+Technologies"/>
 </div>
 
 ---
