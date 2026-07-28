@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.E. IT Engineering Graduate
+- 🎓 B.E-IT Engineering Graduate
 - 💼 Looking for **Java Full Stack Developer** opportunities
 - 🤖 Building **AI-Driven Virtual Repository of Medicinal Herbs in AYUSH**
 - 🌱 Learning **Backend Development, Spring Boot, System Design & DevOps**
@@ -26,7 +26,7 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/parth-wadile-188829332/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" /></a>
+<a href="www.linkedin.com/in/er-pushpak-bendre-307760319" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" /></a>
 <a href="https://www.facebook.com/share/178busq7ye/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>
 <a href="https://instagram.com/parth_wadile02" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" /></a>
 </p>
