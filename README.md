@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Parth%20Sanjay%20Wadile&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-# Hi 👋, I'm Parth Sanjay Wadile
+# Hi 👋, I'm Pushpak Vanji Bendre
 
-### 🚀 Full Stack Java Developer | AI Enthusiast | Computer Engineering Graduate
+### 🚀 Java Full Stack Developer | AI Enthusiast | IT Engineering Graduate
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;React+Developer;AI+Project+Developer;Open+to+Work"/>
 
