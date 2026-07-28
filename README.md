@@ -53,11 +53,9 @@
 
 ## 🚀 Featured Projects
 
-- 🤖 AI Student Examination Surveillance System
-- 🍽 Restaurant Website
+- 🤖 AI-Driven Virtual Repository of Medicinal Herbs in AYUSH
+- 🍽 Cafe Management Website
 - 🌐 Portfolio Website
-- 📰 News Application
-- 📝 Notes Application
 
 ---
 
@@ -66,7 +64,7 @@
 ### Sumago Infotech Pvt. Ltd.
 **Full Stack Developer Intern**
 
-### NETLEAP IT Training & Solution
+### Arrow Technology and Solutions, Pvt Ltd
 **Web Development Intern**
 
 ---
@@ -79,6 +77,7 @@
 - Docker
 - AWS
 - DevOps
+- Manual Testing
 
 ---
 
