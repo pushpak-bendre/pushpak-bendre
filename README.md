@@ -61,8 +61,8 @@
 
 ## 💼 Experience
 
-### Sumago Infotech Pvt. Ltd.
-**Full Stack Developer Intern**
+### TechPyramid Pvt. Ltd.
+**Java Full Stack Developer Intern**
 
 ### Arrow Technology and Solutions, Pvt Ltd
 **Web Development Intern**
