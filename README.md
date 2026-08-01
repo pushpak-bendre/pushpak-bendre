@@ -68,7 +68,15 @@
 **Web Development Intern**
 
 ---
+## 📜 Certifications
 
+🏅 Java Programming – Great Learning
+
+🏅 Full Stack Java Development – Simplilearn
+
+🏅 Artificial Intelligence Foundations – LinkedIn Learning
+
+---
 ## 📚 Currently Learning
 
 - Java Full Stack
